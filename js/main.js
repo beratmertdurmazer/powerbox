@@ -14,10 +14,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox PX1 Yüksek Voltaj Koruma Modülü",
     category: "YÜKSEK VOLTAJ KORUMA MODÜLÜ",
     image: "assets/images/urun/px1.png",
-    oldPrice: 2990,
-    price: 1499,
-    discount: "%50 İndirim",
-    badge: "%50 İndirim",
+    oldPrice: 0,
+    price: 3000,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Tek bir modül ile evdeki tüm prizleri akım korumalı prize dönüştürün. Voltaj dalgalanmalarına karşı tüm elektronik cihazlarınızı koruyun.",
     features: [
@@ -27,7 +27,7 @@ const PRODUCTS_DATA = {
       "Ekstra kapasitör devresi ile ani pik dalgalanmalarını filtreler",
       "2 Yıl Üretici Garantisi"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox PX1 Yüksek Voltaj Koruma Modülü (1.499 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox PX1 Yüksek Voltaj Koruma Modülü (3.000 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox PX1 Yüksek Voltaj Koruma Modülü için toptan alım fiyatı ve koli iskontosu hakkında bilgi almak istiyorum."
   },
   px2: {
@@ -36,10 +36,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox PX2 Voltaj Koruma Modülü",
     category: "YÜKSEK VOLTAJ KORUMA MODÜLÜ",
     image: "assets/images/urun/px2.png",
-    oldPrice: 2590,
-    price: 1299,
-    discount: "%50 İndirim",
-    badge: "%50 İndirim",
+    oldPrice: 0,
+    price: 2000,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Gelişmiş çift kademeli koruma devresi ve dijital göstergesi ile evinizdeki tüm prizleri tek noktadan güvenceye alır.",
     features: [
@@ -49,7 +49,7 @@ const PRODUCTS_DATA = {
       "Ekstra kapasitör devresi ile ani pik dalgalanmalarını filtreler",
       "2 Yıl Üretici Garantisi"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox PX2 Voltaj Koruma Modülü (1.299 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox PX2 Voltaj Koruma Modülü (2.000 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox PX2 Voltaj Koruma Modülü için toptan sipariş ve iskonto detayları hakkında bilgi almak istiyorum."
   },
   px3: {
@@ -58,10 +58,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox PX3 Voltaj Koruma Modülü",
     category: "YÜKSEK VOLTAJ KORUMA MODÜLÜ",
     image: "assets/images/urun/px3.png",
-    oldPrice: 1990,
-    price: 999,
-    discount: "%50 İndirim",
-    badge: "%50 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Yüksek akım ve sanayi tipi hatlar için üst düzey aşırı gerilim kalkanı ve pik filtreleme modülüdür.",
     features: [
@@ -70,7 +70,7 @@ const PRODUCTS_DATA = {
       "Ekstra kapasitör devresi ile ani pik dalgalanmalarını filtreler",
       "2 Yıl Üretici Garantisi"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox PX3 Voltaj Koruma Modülü (999 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox PX3 Voltaj Koruma Modülü (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox PX3 Voltaj Koruma Modülü için toptan sipariş ve iskonto detayları hakkında bilgi almak istiyorum."
   },
   gc1: {
@@ -79,10 +79,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox G-C Fişli Gaz Alarm Dedektörü",
     category: "220V PRİZE TAKILAN KABLOSUZ GAZ DEDEKTÖRÜ",
     image: "assets/images/urun/gc1-gaz.png",
-    oldPrice: 1990,
-    price: 499,
-    discount: "%75 İndirim",
-    badge: "%75 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Kurulum ve kablo çekme derdi olmadan doğrudan prize takılarak kullanılan yüksek güvenlikli gaz kaçak algılama ve erken uyarı dedektörüdür.",
     features: [
@@ -92,7 +92,7 @@ const PRODUCTS_DATA = {
       "Talebe göre alev algılama ve farklı gaz çeşitlerine göre özel üretim imkanı",
       "Bazen küçük detaylar hayat kurtarır..!"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox G-C Fişli Gaz Alarm Dedektörü (499 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox G-C Fişli Gaz Alarm Dedektörü (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox G-C Fişli Gaz Alarm Dedektörü için toptan sipariş ve fiyat bilgisi almak istiyorum."
   },
   ga: {
@@ -101,10 +101,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox G-A Gaz Alarm Dedektörü (LPG'li Araç & Taşınabilir)",
     category: "LPG'Lİ ARAÇ & TAŞINABİLİR GAZ DEDEKTÖRÜ",
     image: "assets/images/urun/ga-arac.png",
-    oldPrice: 3190,
-    price: 799,
-    discount: "%75 İndirim",
-    badge: "%75 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "LPG'li araçlar başta olmak üzere ev, karavan veya teknede; ister 3 adet kalem pil ile seyyar dedektör olarak, ister 12V besleme soketine bağlanarak sabit erken uyarı sistemi olarak her yerde kullanılabilir.",
     features: [
@@ -115,7 +115,7 @@ const PRODUCTS_DATA = {
       "Talebe göre alev algılama ve gaz çeşitlerine göre üretim yapılır",
       "Bazen küçük detaylar hayat kurtarır..!"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox G-A Gaz Alarm Dedektörü (799 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox G-A Gaz Alarm Dedektörü (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox G-A Gaz Alarm Dedektörü için toptan sipariş ve fiyat bilgisi almak istiyorum."
   },
   kg: {
@@ -124,10 +124,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox K-G Portatif Gaz Alarm Dedektörü (Ev, Araç, Karavan & Her Yerde)",
     category: "EV • ARAÇ • KARAVAN • HER YERDE TAŞINABİLİR DEDEKTÖR",
     image: "assets/images/urun/kg-karavan.png",
-    oldPrice: 2790,
-    price: 699,
-    discount: "%75 İndirim",
-    badge: "%75 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Sadece karavan ve teknelerle sınırlı değil; evde, mutfakta, arabada, yazlıkta veya çadırda gaz olan her yerde montaj ve kablo çekme derdi olmadan pilli veya 5V adaptörle seyyar olarak güvenle kullanılır.",
     features: [
@@ -139,7 +139,7 @@ const PRODUCTS_DATA = {
       "Gaz şüphesi duyulan her noktada seyyar test dedektörü olarak pratik kullanım",
       "Bazen küçük detaylar hayat kurtarır..!"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox K-G Portatif Gaz Alarm Dedektörü (699 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox K-G Portatif Gaz Alarm Dedektörü (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox K-G Portatif Gaz Alarm Dedektörü için toptan sipariş ve fiyat bilgisi almak istiyorum."
   },
   tasarruf: {
@@ -148,10 +148,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox Elektrik Tasarruf Cihazı (Ev Tipi Monofaze / Sanayi Özel kW)",
     category: "MONOFAZE EV TİPİ & TRİFAZE SANAYİ",
     image: "assets/images/urun/elektrik-tasarruf.png",
-    oldPrice: 1250,
-    price: 499,
-    discount: "%60 İndirim",
-    badge: "%60 İndirim",
+    oldPrice: 0,
+    price: 2000,
+    discount: "",
+    badge: "",
     wholesaleTip: "İş yeri ve sanayi (trifaze) kW modelleri için özel teklif",
     desc: "Ev tipi monofaze priz ve sigorta bağlantılı mini kompanzasyon cihazı. %25'e varan tasarruf sağlar. Sanayi ve iş yerleri için her kW değerine uygun trifaze özel mühendislik imalatı desteği sunulur.",
     features: [
@@ -161,7 +161,7 @@ const PRODUCTS_DATA = {
       "Sanayi ve ticari işletmeler için kW değerine göre özel imalat desteği",
       "2 Yıl Üretici Garantisi"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamındaki Powerbox Ev Tipi Elektrik Tasarruf Cihazı (499 TL) hakkında sipariş vermek istiyorum.",
+    waMsg: "Merhaba Powerbox, Powerbox Ev Tipi Elektrik Tasarruf Cihazı (2.000 TL) hakkında sipariş vermek istiyorum.",
     wholesaleMsg: "Merhaba Powerbox, işletmemiz / iş yerimiz için sanayi tipi elektrik tasarruf cihazı ve kW değerimize uygun özel fiyat teklifi almak istiyorum."
   },
   ap1: {
@@ -170,10 +170,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox AP1 16A Akım Korumalı Priz",
     category: "16A GÜÇLÜ AKIM KORUMALI PRİZ",
     image: "assets/images/urun/ap1.png",
-    oldPrice: 1490,
-    price: 749,
-    discount: "%50 İndirim",
-    badge: "%50 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Rakipleri gibi sadece yüksek voltaja karşı korumaz; ekstra kapasitör haznesi sayesinde voltaj oynamalarını minimize ederek elektronik eşyalarınızın rahat çalışmasını sağlar ve ömrünü uzatır.",
     features: [
@@ -183,7 +183,7 @@ const PRODUCTS_DATA = {
       "Prize doğrudan tak-çalıştır pratik kullanım",
       "2 Yıl Üretici Garantisi"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox AP1 Akım Korumalı Priz (749 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox AP1 Akım Korumalı Priz (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox AP1 Akım Korumalı Priz için toptan koli siparişi ve fiyat teklifi almak istiyorum."
   },
   hasere: {
@@ -192,10 +192,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox Gerçek 22 kHz Ultrasonik Haşere Kovucu",
     category: "220V PRİZE TAK-ÇALIŞTIR ULTRASONİK",
     image: "assets/images/urun/hasere-kovucu.png",
-    oldPrice: 1190,
-    price: 499,
-    discount: "%58 İndirim",
-    badge: "%58 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "220V prize takılarak kullanılan Powerbox haşere kovucu, yaydığı 19-22 kHz ultrasonik ses dalgaları ile sinek, sivrisinek, fare dahil tüm haşeratı ortamdan uzaklaştırır.",
     features: [
@@ -204,7 +204,7 @@ const PRODUCTS_DATA = {
       "Kimyasal, tablet veya zehir içermez, çevre ve evcil hayvan dostudur",
       "Tak-çalıştır 7/24 kesintisiz koruma sağlar"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox Gerçek 22 kHz Haşere Kovucu (499 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox Gerçek 22 kHz Haşere Kovucu (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox Haşere Kovucu için toptan koli siparişi ve iskonto detaylarını öğrenmek istiyorum."
   },
   elektrosok: {
@@ -213,10 +213,10 @@ const PRODUCTS_DATA = {
     fullName: "Powerbox 400 kV Kompakt Elektro Şok Cihazı",
     category: "YÜKSEK GERİLİM & KİŞİSEL GÜVENLİK",
     image: "assets/images/urun/elektrosok.png",
-    oldPrice: 1590,
-    price: 749,
-    discount: "%53 İndirim",
-    badge: "%53 İndirim",
+    oldPrice: 0,
+    price: 1500,
+    discount: "",
+    badge: "",
     wholesaleTip: "Koli ve toptan alımlarda özel iskonto",
     desc: "Kişisel güvenlik ve caydırıcı koruma için özel olarak geliştirilmiş yüksek gerilimli kompakt elektro şok cihazı.",
     features: [
@@ -225,7 +225,7 @@ const PRODUCTS_DATA = {
       "Kişisel savunma, esnaf ve güvenlik görevlileri için pratik caydırıcı çözüm",
       "Dahili şarj edilebilir batarya ve emniyet kilit mekanizması"
     ],
-    waMsg: "Merhaba Powerbox, kampanya kapsamında 1 adet Powerbox 400 kV Elektro Şok Cihazı (749 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
+    waMsg: "Merhaba Powerbox, 1 adet Powerbox 400 kV Elektro Şok Cihazı (1.500 TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?",
     wholesaleMsg: "Merhaba Powerbox, Powerbox Elektro Şok Cihazı için toptan koli siparişi ve fiyat teklifi almak istiyorum."
   },
   demonte: {
@@ -429,7 +429,8 @@ function getCartTotals() {
     if (prod) {
       count += item.qty;
       subtotal += prod.price * item.qty;
-      oldSubtotal += prod.oldPrice * item.qty;
+      const effectiveOld = prod.oldPrice > prod.price ? prod.oldPrice : prod.price;
+      oldSubtotal += effectiveOld * item.qty;
     }
   });
 
@@ -508,8 +509,8 @@ function renderCartUI() {
             </div>
             <div class="cart-item-prices">
               <span class="cart-item-now">${prod.price.toLocaleString("tr-TR")} TL</span>
-              <span class="cart-item-old">${prod.oldPrice.toLocaleString("tr-TR")} TL</span>
-              <span class="cart-item-disc">${prod.discount}</span>
+              ${prod.oldPrice > prod.price ? `<span class="cart-item-old">${prod.oldPrice.toLocaleString("tr-TR")} TL</span>` : ""}
+              ${prod.discount ? `<span class="cart-item-disc">${prod.discount}</span>` : ""}
             </div>
             <div class="cart-item-bottom">
               <div class="cart-qty-ctrl">
@@ -532,8 +533,14 @@ function renderCartUI() {
     const sumDiscount = document.getElementById("cartSumDiscount");
     const sumFinal = document.getElementById("cartSumFinal");
 
-    if (sumOld) sumOld.textContent = `${oldSubtotal.toLocaleString("tr-TR")} TL`;
-    if (sumDiscount) sumDiscount.textContent = `- ${totalDiscount.toLocaleString("tr-TR")} TL`;
+    if (sumOld) {
+      sumOld.textContent = `${oldSubtotal.toLocaleString("tr-TR")} TL`;
+      if (sumOld.parentElement) sumOld.parentElement.style.display = totalDiscount > 0 ? "" : "none";
+    }
+    if (sumDiscount) {
+      sumDiscount.textContent = `- ${totalDiscount.toLocaleString("tr-TR")} TL`;
+      if (sumDiscount.parentElement) sumDiscount.parentElement.style.display = totalDiscount > 0 ? "" : "none";
+    }
     if (sumFinal) sumFinal.textContent = `${subtotal.toLocaleString("tr-TR")} TL`;
   }
 }
@@ -565,7 +572,7 @@ function buyProductNow(productId) {
   const prod = PRODUCTS_DATA[productId];
   if (!prod) return;
 
-  const msg = prod.waMsg || `Merhaba Powerbox, lansman kampanyası kapsamında 1 adet *${prod.fullName || prod.title}* (${prod.price.toLocaleString("tr-TR")} TL) indirimli perakende fiyatıyla sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?`;
+  const msg = prod.waMsg || `Merhaba Powerbox, 1 adet *${prod.fullName || prod.title}* (${prod.price.toLocaleString("tr-TR")} TL) sipariş etmek istiyorum. Teslimat ve ödeme detaylarını alabilir miyim?`;
   const url = `https://wa.me/${WHATSAPP_INT_NUMBER}?text=${encodeURIComponent(msg)}`;
   window.open(url, "_blank");
 }
@@ -779,9 +786,25 @@ function openProductModal(productId) {
   if (modalTitle) modalTitle.textContent = product.fullName || product.title;
   if (modalDesc) modalDesc.textContent = product.desc;
 
-  if (modalOldPrice) modalOldPrice.textContent = `${product.oldPrice.toLocaleString("tr-TR")} TL`;
+  if (modalOldPrice) {
+    if (product.oldPrice > product.price) {
+      modalOldPrice.textContent = `${product.oldPrice.toLocaleString("tr-TR")} TL`;
+      modalOldPrice.style.display = "";
+    } else {
+      modalOldPrice.textContent = "";
+      modalOldPrice.style.display = "none";
+    }
+  }
   if (modalFinalPrice) modalFinalPrice.textContent = `${product.price.toLocaleString("tr-TR")} TL`;
-  if (modalDiscountTag) modalDiscountTag.textContent = product.discount;
+  if (modalDiscountTag) {
+    if (product.discount) {
+      modalDiscountTag.textContent = product.discount;
+      modalDiscountTag.style.display = "";
+    } else {
+      modalDiscountTag.textContent = "";
+      modalDiscountTag.style.display = "none";
+    }
+  }
 
   // Features list
   if (modalFeatures) {
@@ -909,9 +932,9 @@ function setupSearch() {
           <span class="search-cat">${p.category}</span>
           <h4 class="search-title">${p.title}</h4>
           <div class="search-price-row">
-            <span class="search-old-price">${p.oldPrice.toLocaleString("tr-TR")} TL</span>
+            ${p.oldPrice > p.price ? `<span class="search-old-price">${p.oldPrice.toLocaleString("tr-TR")} TL</span>` : ""}
             <span class="search-final-price">${p.price.toLocaleString("tr-TR")} TL</span>
-            <span class="search-discount-badge">${p.discount}</span>
+            ${p.discount ? `<span class="search-discount-badge">${p.discount}</span>` : ""}
           </div>
         </div>
         <button type="button" class="search-action-btn">İncele →</button>
@@ -1005,9 +1028,15 @@ function showCurrentStory() {
   const cartBtn = document.getElementById("storyAddCartBtn");
 
   if (story.productId === "demonte") {
-    if (oldPriceEl) oldPriceEl.textContent = "";
+    if (oldPriceEl) {
+      oldPriceEl.textContent = "";
+      oldPriceEl.style.display = "none";
+    }
     if (priceNowEl) priceNowEl.textContent = "Teklif Usulü";
-    if (discountTagEl) discountTagEl.textContent = "Okul & Proje";
+    if (discountTagEl) {
+      discountTagEl.textContent = "Okul & Proje";
+      discountTagEl.style.display = "";
+    }
     if (wholesaleTipEl) wholesaleTipEl.textContent = "💼 Her ürün için özel kit oluşturulur, teklif isteyiniz";
     if (cartBtn) cartBtn.style.display = "none";
     if (buyBtn) {
@@ -1018,13 +1047,25 @@ function showCurrentStory() {
     }
   } else {
     if (oldPriceEl) {
-      oldPriceEl.textContent = prod ? `${prod.oldPrice.toLocaleString("tr-TR")} TL` : "";
+      if (prod && prod.oldPrice > prod.price) {
+        oldPriceEl.textContent = `${prod.oldPrice.toLocaleString("tr-TR")} TL`;
+        oldPriceEl.style.display = "";
+      } else {
+        oldPriceEl.textContent = "";
+        oldPriceEl.style.display = "none";
+      }
     }
     if (priceNowEl) {
       priceNowEl.textContent = prod ? `${prod.price.toLocaleString("tr-TR")} TL` : "";
     }
     if (discountTagEl) {
-      discountTagEl.textContent = prod?.discount || "Lansman İndirimi";
+      if (prod && prod.discount) {
+        discountTagEl.textContent = prod.discount;
+        discountTagEl.style.display = "";
+      } else {
+        discountTagEl.textContent = "";
+        discountTagEl.style.display = "none";
+      }
     }
     if (wholesaleTipEl) {
       wholesaleTipEl.textContent = prod?.wholesaleTip 
